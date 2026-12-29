@@ -1,2 +1,3 @@
-# bardown-site
-Bar Down support and privacy pages
+# Bar Down
+
+Support and privacy pages for the Bar Down iPhone game.
